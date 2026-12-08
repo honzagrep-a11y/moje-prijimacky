@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#2457a7">
+  <meta name="description" content="Každý den jedna matematická a jedna česká úloha pro přijímačky na osmileté gymnázium.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>Moje přijímačky</title>
+</head>
+<body>
+  <header class="top">
+    <div class="brand"><div class="logo">🎓</div><div><strong>Moje přijímačky</strong><small>5. třída · osmileté gymnázium</small></div></div>
+    <div class="date" id="today"></div>
+  </header>
+  <main>
+    <section class="intro">
+      <span class="eyebrow">DENNÍ TRÉNINK</span>
+      <h1>Dnes zvládneš dvě úlohy.</h1>
+      <p>Každý den trochu matematiky a češtiny. Pravidelný trénink se počítá!</p>
+      <div class="progress"><div><b id="done">0</b><span>/ 2 hotovo</span></div><div class="bar"><i id="bar"></i></div></div>
+    </section>
+    <section class="task" id="math-card">
+      <div class="task-head"><span class="subject math">∑ MATEMATIKA</span><span class="status" id="math-status">Čeká na tebe</span></div>
+      <h2 id="math-title"></h2><p id="math-question"></p>
+      <div id="math-options" class="options"></div>
+      <div id="math-feedback" class="feedback" aria-live="polite"></div>
+      <button id="math-submit" class="primary" disabled>Vyhodnotit matematiku</button>
+    </section>
+    <section class="task" id="czech-card">
+      <div class="task-head"><span class="subject czech">Aa ČEŠTINA</span><span class="status" id="czech-status">Čeká na tebe</span></div>
+      <h2 id="czech-title"></h2><p id="czech-question"></p>
+      <div id="czech-options" class="options"></div>
+      <div id="czech-feedback" class="feedback" aria-live="polite"></div>
+      <button id="czech-submit" class="primary" disabled>Vyhodnotit češtinu</button>
+    </section>
+    <section class="summary">
+      <h2>Tvoje statistiky</h2>
+      <div class="stats">
+        <div><b id="total-days">0</b><span>dní s dokončeným tréninkem</span></div>
+        <div><b id="total-correct">0</b><span>správných odpovědí</span></div>
+      </div>
+      <button class="secondary" id="reset">Vymazat historii v tomto telefonu</button>
+    </section>
+    <p class="note">Ukázková verze: úlohy jsou nově vytvořené ve stylu přijímacích zkoušek, nejsou to doslovné úlohy CERMAT/TAU. Výsledky se zatím ukládají pouze v tomto prohlížeči a telefonu.</p>
+  </main>
+  <footer>Moje přijímačky · Procvičuj každý den</footer>
+  <script src="app.js"></script>
+</body>
+</html>
